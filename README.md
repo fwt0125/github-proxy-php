@@ -6,7 +6,7 @@ Github下载加速器PHP版
 ![License](https://shields.io)
 ![Lightweight](https://shields.io)
 
-一个轻量级、单文件、支持流式传输的 **GitHub 文件下载加速代理（PHP 版）**。专为国内网络环境优化 GitHub Releases、Raw 文件及源码压缩包的下载体验而设计。
+一个轻量级、单文件、支持流式传输的 **GitHub 文件下载加速代理（PHP 版）**。专为国内网络环境优化 GitHub Releases、Raw 文件及源码压缩包的下载体验而设计。完全支持断点续传和Releases 发行版附件（如 .exe、.zip、.dmg、.tar.gz）下载软件多线程。
 
 ## ✨ 核心特性
 
